@@ -50,7 +50,7 @@
     "jest": "^30.2.0",
     "prisma": "^6.8.2",
     "supertest": "^7.1.0",
-    "ts-jest": "^29.4.0",
+    "ts-jest": "^29.4.6",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.0.0"
   },
